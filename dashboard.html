@@ -1,0 +1,139 @@
+<html>
+    <head>
+        <title>Regel</title>
+        <style>
+            body{
+                background-color:rgb(255, 245, 245);
+            }
+            .temp{
+                background-color: snow;
+                border-radius: 25px;
+                box-shadow: 0px 2px 8px grey;
+                height: 98%;
+                width: 99%;
+                justify-content: center;
+                left: 7px;
+                position: absolute;
+                overflow: hidden;
+            }
+            .icon img{
+                width: 64px;
+                height: 64px;
+                border-radius: 80%;
+                padding: 10px;
+            }
+            .titl{
+                top: 9px;
+                left: 80px;
+                position: absolute;
+            }
+            #userName{
+                font-size: 34px;
+                font-weight: bold;
+                color: black;
+            }
+            .bd{
+                background-color:rgb(238, 238, 238);
+                height: 99%;
+                border-radius: 25px;
+                padding: 5px;
+                width: 81%;
+                top: 1px;
+                left: 280px;
+                position: absolute;
+            }
+            .bd h2{
+                padding-left: 7px;
+            }
+            .cd{
+                background-color:rgb(237, 187, 237);
+                width: 280px;
+                height: 120px;
+                padding: 10px;
+                border-radius: 10px;
+                font-size: larger;
+                box-shadow: 0px 2px 8px gray;
+                transition: all 0.3s ease;
+            }
+            .cds{
+                display: grid;
+                grid-template-columns: repeat(2,300px);
+                justify-content: center;
+                margin: 40px;
+                gap: 100px;
+            }
+            .cd:hover{
+                width: 300px;
+                height: 140px;
+                font-size: x-large;
+            }
+            ul{
+                font-size: large;
+                list-style: none;
+                margin: 0;
+                width: 190px;
+                padding-left:23px ;
+            }
+            li:hover{
+                background-color: rgb(194, 194, 194);
+                width: 190px;
+                height: 23px;
+                border-radius: 7px;
+            }
+            li{
+                padding: 13px;
+            }
+            a{
+                text-decoration: none;
+                color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="temp">
+            <div class="icon">
+                <img src="icon.webp" alt="ic">
+            </div>
+            <div  class="titl" id="welcomeUser">
+                <h2>Welcome, <span id="userName"></span> </h2>
+            </div>
+            <br>
+            <br>
+            <br>
+            <div class="lst">
+                <ul>
+                    <li >Dashboard</li>
+                    <br>
+                    <br>
+                    <li>
+                        <a href="#" onclick="logout()">Log Out</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="bd">
+                <h2>Dashboard</h2>
+                <br>
+                <br>
+                <div class="cds">
+                    <div class="cd">
+                        <h3>Steps Walked 👣</h3>
+                        <p>1,054</p>
+                    </div>
+                    <div class="cd">
+                        <h3>Heart Rate 💓</h3>
+                        <p>98bpm</p>
+                    </div>
+                    <div class="cd">
+                        <h3>Calories Burned 🏋🏻‍♀️</h3>
+                        <p>750cal</p>
+                    </div>
+                    <div class="cd">
+                        <h3>Sleep 😴</h3>
+                        <p>170 minutes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="dashboard.js"></script>
+    </body>
+</html>

@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>Regel</title>
+        <style>
+            img{
+                width: 100%;
+                height: 100%;
+            }
+            body{
+                margin: 0;
+                font-size: large;
+            }
+            .fm{
+                border: 5px solid black;
+                border-radius: 4px;
+                top: 26%;
+                left: 58%;
+                position: absolute;
+                width: 300px;
+                height: 350px;
+                text-align: center;
+                padding: 14px;
+                backdrop-filter: blur(2px);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            label{
+                font-size: larger;
+            }
+            input{
+                border-radius: 4px;
+                box-shadow: none;
+                background-color: beige;
+                height: 24px;
+            }
+            button{
+                background-color: green;
+                width: 100px;
+                height: 30px;
+                border-radius: 4px;
+                color: white;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+            button:hover{
+                background-color: rgb(79, 146, 79);
+                width: 110px;
+                height: 32px;
+            }
+            a{
+                text-decoration: none;
+            }
+            .btn{
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <img src="br.avif" alt="back">
+        <div class="fm">
+            <form onsubmit="return loginUser()">
+                <h3>Login</h3>
+                <label for="UserName">Email:</label>
+                <input type="email" id="email" placeholder="Enter your email ">
+                <br><br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your Password">
+                <br><br>
+                <button>Login</button>
+                <br>
+                <br>
+            </form>
+        </div>
+        <script src="login.js"></script>
+    </body>
+</html>

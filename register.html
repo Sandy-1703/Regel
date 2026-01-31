@@ -1,0 +1,81 @@
+<html>
+    <head>
+        <title>Regel</title>
+        <style>
+            img{
+                width: 100%;
+                height: 100%;
+            }
+            body{
+                margin: 0;
+                font-size: large;
+            }
+            .fm{
+                border: 3px solid black;
+                top: 26%;
+                left: 10%;
+                position: absolute;
+                width: 300px;
+                height: 350px;
+                text-align: center;
+                padding: 14px;
+                backdrop-filter: blur(2px);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            label{
+                font-size: larger;
+            }
+            input{
+                border-radius: 2px;
+                box-shadow: none;
+            }
+            button{
+                background-color: green;
+                width: 100px;
+                height: 30px;
+                border-radius: 4px;
+                color: white;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+            button:hover{
+                background-color: rgb(79, 146, 79);
+                width: 110px;
+                height: 32px;
+            }
+            a{
+                text-decoration: none;
+                color: black;
+                font-size: medium;
+            }
+            a:hover{
+                color: red;
+                font-size: large;
+            }
+        </style>
+    </head>
+    <body>
+        <img src="bk.webp" alt="back">
+        <div class="fm">
+            <form onsubmit="return registerUser()">
+                <h3>Registeration</h3>
+                <label for="UserName">Name:</label>
+                <input type="name" id="Username" placeholder="Enter your Username ">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Enter your Email-Id">
+                <br><br>
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your Password">
+                <br><br>
+                <button type="submit">Register</button>
+                <br>
+                <br>
+                <br>
+                <a href="login.html">Already have an account? <strong>Login</strong></a>
+            </form>
+        </div>
+        <script src="register.js"></script>
+    </body>
+</html>
